@@ -1,0 +1,29 @@
+name: tugas_pab
+description: "A new Flutter project."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.4
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  # Package DIPINDAH KE SINI biar bisa jalan
+  video_player: ^2.8.2
+  audioplayers: ^5.2.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    # JALUR DISAMAKAN DENGAN SCREENSHOT LAPTOP LU
+    - images/foto.jpeg
+    - images/vidio.mp4
+    - images/music.mp3
